@@ -16,6 +16,8 @@
 | `dino`   | 小恐龙   | `games/dino/index.html`   | ✅ 可玩 | 彩色场景里跳跃躲避仙人掌和飞鸟，越跑越快 |
 | `plane`  | 打飞机   | `games/plane/index.html`  | ✅ 可玩 | 微信经典打飞机小游戏,重温经典. |
 | `xiangqi` | 中国象棋 | `games/xiangqi/index.html` | ✅ 可玩 | 落点提示、走子滑动，电脑分简单、一般、困难 |
+| `gomoku` | 五子棋 | `games/gomoku/index.html` | ✅ 可玩 | 十五路棋盘，黑棋先下，先连成五子者胜 |
+| `tank` | 坦克大战 | `games/tank/index.html` | ✅ 可玩 | 三十关，砖墙逐块打掉，闪红坦克掉奖励，第三颗星星打钢墙 |
 
 > 新增游戏时：在 `games/` 下以「内部标识」为名建立文件夹（内含 `index.html`），并在根目录 `index.html` 的游戏列表中加入对应卡片。
 
@@ -34,7 +36,9 @@
 │   ├── sokoban/index.html  # 推箱子
 │   ├── dino/index.html     # 小恐龙
 │   ├── plane/index.html    # 打飞机
-│   └── xiangqi/index.html  # 中国象棋
+│   ├── xiangqi/index.html  # 中国象棋
+│   ├── gomoku/index.html   # 五子棋
+│   └── tank/index.html     # 坦克大战
 ├── .gitignore
 ├── README.md
 └── LICENSE

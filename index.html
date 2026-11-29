@@ -17,114 +17,109 @@
     background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
     font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
     color: #e6f7ff;
-    padding: 48px 20px 40px;
+    padding: 36px 16px 32px;
   }
 
   header {
     text-align: center;
-    margin-bottom: 44px;
+    margin-bottom: 28px;
   }
 
   .logo {
-    width: 84px;
-    height: 84px;
+    width: 64px;
+    height: 64px;
     display: block;
-    margin: 0 auto 14px;
+    margin: 0 auto 10px;
     filter: drop-shadow(0 0 16px rgba(124, 231, 255, 0.4));
   }
 
   h1 {
-    font-size: 40px;
+    font-size: 32px;
     letter-spacing: 6px;
     color: #7ce7ff;
     text-shadow: 0 0 20px rgba(124, 231, 255, 0.5);
-    margin-bottom: 12px;
+    margin-bottom: 8px;
   }
 
   .subtitle {
-    font-size: 16px;
+    font-size: 14px;
     color: #a8d8ea;
     letter-spacing: 2px;
   }
 
   .game-list {
-    display: flex;
-    gap: 32px;
-    flex-wrap: wrap;
-    justify-content: center;
-    max-width: 1100px;
+    width: min(760px, 100%);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
   }
 
   .game-card {
-    display: block;
-    width: 280px;
-    padding: 36px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 164px;
+    padding: 16px 8px 12px;
     background: rgba(255, 255, 255, 0.06);
     border: 1px solid #2c5364;
-    border-radius: 18px;
+    border-radius: 14px;
     text-decoration: none;
     color: #e6f7ff;
     text-align: center;
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
-    backdrop-filter: blur(4px);
-    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s, background 0.2s;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+    transition: transform 0.18s, border-color 0.18s, background 0.18s;
   }
 
   .game-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-3px);
     border-color: #00c9a7;
     background: rgba(0, 201, 167, 0.1);
-    box-shadow: 0 18px 50px rgba(0, 201, 167, 0.25);
   }
 
-  .game-card:active { transform: translateY(-3px); }
-
   .game-icon {
-    font-size: 64px;
-    line-height: 1;
-    margin-bottom: 20px;
-    display: block;
+    width: 40px;
+    height: 40px;
+    font-size: 32px;
+    line-height: 40px;
+    margin-bottom: 8px;
   }
 
   .game-card h2 {
-    font-size: 24px;
-    letter-spacing: 3px;
-    margin-bottom: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
     color: #7ce7ff;
   }
 
   .game-card p {
-    font-size: 14px;
+    width: 100%;
+    font-size: 13px;
     color: #a8d8ea;
-    line-height: 1.7;
-    margin-bottom: 22px;
+    line-height: 1.45;
+    height: 2.9em;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
   }
-
-  .play-btn {
-    display: inline-block;
-    padding: 9px 30px;
-    border-radius: 22px;
-    background: #00c9a7;
-    color: #062b26;
-    font-weight: bold;
-    font-size: 15px;
-    letter-spacing: 2px;
-    transition: background 0.15s;
-  }
-
-  .game-card:hover .play-btn { background: #2ee6c4; }
 
   footer {
-    margin-top: 52px;
+    margin-top: 28px;
     font-size: 13px;
     color: #6e97a8;
     letter-spacing: 1px;
+  }
+
+  @media (max-width: 640px) {
+    .game-list { grid-template-columns: repeat(2, 1fr); }
+    h1 { font-size: 26px; letter-spacing: 3px; }
   }
 </style>
 </head>
 <body>
   <header>
-    <img class="logo" src="assets/logo.svg" alt="" width="84" height="84">
+    <img class="logo" src="assets/logo.svg" alt="" width="64" height="64">
     <h1>小游戏中心</h1>
     <div class="subtitle">选择一款游戏开始吧</div>
   </header>
@@ -133,74 +128,76 @@
     <a class="game-card" href="games/snake/index.html">
       <span class="game-icon">🐍</span>
       <h2>贪吃蛇</h2>
-      <p>控制小蛇吃掉食物，越长越快，小心别撞到墙和自己的身体。</p>
-      <span class="play-btn">开始游戏</span>
+      <p>吃掉食物会变长，越长越快，别撞墙。</p>
     </a>
 
     <a class="game-card" href="games/tetris/index.html">
       <span class="game-icon">🧱</span>
       <h2>俄罗斯方块</h2>
-      <p>移动、旋转下落的方块，填满整行即可消除，等级越高挑战越大。</p>
-      <span class="play-btn">开始游戏</span>
+      <p>移动旋转下落的方块，填满一行就消除。</p>
     </a>
 
     <a class="game-card" href="games/mota/index.html">
       <span class="game-icon">🏰</span>
       <h2>魔塔</h2>
-      <p>三十层迷宫魔塔。有的怪能绕开，有的门要拿了更高的钥匙再下来开。</p>
-      <span class="play-btn">开始游戏</span>
+      <p>三十层迷宫往上走，有的怪可以绕开。</p>
     </a>
 
     <a class="game-card" href="games/2048/index.html">
       <span class="game-icon">🔢</span>
       <h2>2048</h2>
-      <p>滑动合并相同数字，一路冲到 2048，还可以继续往上合。</p>
-      <span class="play-btn">开始游戏</span>
+      <p>滑动合并相同数字，合上去之后还能继续。</p>
     </a>
 
     <a class="game-card" href="games/sudoku/index.html">
       <span class="game-icon">9️⃣</span>
       <h2>数独</h2>
-      <p>在每行、每列、每宫填入 1 到 9，数字不能重复。</p>
-      <span class="play-btn">开始游戏</span>
+      <p>每行每列每宫填入 1 到 9，不能重复。</p>
     </a>
 
     <a class="game-card" href="games/minesweeper/index.html">
       <span class="game-icon">💣</span>
       <h2>扫雷</h2>
-      <p>根据数字推断地雷位置。第一下不会踩雷，右键可以插旗。</p>
-      <span class="play-btn">开始游戏</span>
+      <p>看数字判断地雷在哪，第一下不会踩雷。</p>
     </a>
 
     <a class="game-card" href="games/sokoban/index.html">
       <span class="game-icon">📦</span>
       <h2>推箱子</h2>
-      <p>一百关。把木箱推到绿色叉上，后面的关卡要先想好顺序。</p>
-      <span class="play-btn">开始游戏</span>
+      <p>一百关，把木箱推到绿色叉上，想好顺序。</p>
     </a>
 
     <a class="game-card" href="games/dino/index.html">
       <span class="game-icon">🦕</span>
       <h2>小恐龙</h2>
-      <p>跳过仙人掌，蹲过低飞的鸟，看这一跑能坚持多远。</p>
-      <span class="play-btn">开始游戏</span>
+      <p>跳过仙人掌，蹲过低飞的鸟，看能跑多远。</p>
     </a>
 
     <a class="game-card" href="games/plane/index.html">
       <span class="game-icon">✈️</span>
       <h2>打飞机</h2>
-      <p>微信经典打飞机小游戏,重温经典.</p>
-      <span class="play-btn">开始游戏</span>
+      <p>经典打飞机，子弹自己打，躲开冲来的敌机。</p>
     </a>
 
     <a class="game-card" href="games/xiangqi/index.html">
       <span class="game-icon">🔴</span>
       <h2>中国象棋</h2>
-      <p>选中棋子能看到落点，走子会滑过去。电脑有简单、一般、困难。</p>
-      <span class="play-btn">开始游戏</span>
+      <p>选中能看到落点，走子会滑过去和电脑下。</p>
+    </a>
+
+    <a class="game-card" href="games/gomoku/index.html">
+      <span class="game-icon">⚫</span>
+      <h2>五子棋</h2>
+      <p>黑棋先下，横竖斜凑满五子就赢。</p>
+    </a>
+
+    <a class="game-card" href="games/tank/index.html">
+      <span class="game-icon">🪖</span>
+      <h2>坦克大战</h2>
+      <p>三十关原版地图，打闪红坦克吃奖励。</p>
     </a>
   </main>
 
-  <footer>共 10 款游戏 · 纯 HTML / JavaScript 实现，无需联网</footer>
+  <footer>共 12 款游戏 · 纯 HTML / JavaScript 实现，无需联网</footer>
 </body>
 </html>
