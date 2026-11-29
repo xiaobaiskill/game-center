@@ -14,6 +14,7 @@
 | `minesweeper` | 扫雷 | `games/minesweeper/index.html` | ✅ 可玩 | 方格棋盘，按数字找地雷，第一下安全，支持初级到高级 |
 | `sokoban` | 推箱子  | `games/sokoban/index.html` | ✅ 可玩 | 砖墙木箱，一百关，可撤销 |
 | `dino`   | 小恐龙   | `games/dino/index.html`   | ✅ 可玩 | 彩色场景里跳跃躲避仙人掌和飞鸟，越跑越快 |
+| `plane`  | 打飞机   | `games/plane/index.html`  | ✅ 可玩 | 微信经典打飞机小游戏,重温经典. |
 | `xiangqi` | 中国象棋 | `games/xiangqi/index.html` | ✅ 可玩 | 落点提示、走子滑动，电脑分简单、一般、困难 |
 
 > 新增游戏时：在 `games/` 下以「内部标识」为名建立文件夹（内含 `index.html`），并在根目录 `index.html` 的游戏列表中加入对应卡片。
@@ -32,6 +33,7 @@
 │   ├── minesweeper/index.html # 扫雷
 │   ├── sokoban/index.html  # 推箱子
 │   ├── dino/index.html     # 小恐龙
+│   ├── plane/index.html    # 打飞机
 │   └── xiangqi/index.html  # 中国象棋
 ├── .gitignore
 ├── README.md
